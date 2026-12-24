@@ -5,12 +5,20 @@
 <ul><li>Your Google account's ID, email address and name, to recognize you when you sign in and to show which account is linked.</li>
 <li>Permission to use only the files Helix itself creates in your Google Drive. It keeps them in a folder called “Helix backups” and cannot see any other file in your Drive.</li></ul>
 <h2>What Helix saves in your Drive</h2>
-<p>A backup of every profile in your Helix account: settings, themes, lists, ratings, watch history and film journal, with the titles' names, and the name of the computer that runs Helix. It contains no passwords, PINs or keys. Helix keeps the last 14 daily backups and deletes older ones.</p>
+<h3>Your own backup</h3>
+<p>A backup of every profile in your Helix account: settings, themes, lists, ratings, watch history and film journal, with the titles' names, and the name of the computer that runs Helix. You can leave out parts of it in Helix. It contains no passwords, PINs or keys. Helix keeps the last 14 daily backups and deletes older ones.</p>
+<h3>The whole-server backup</h3>
+<p>The administrator of a Helix server can also switch on a backup of the whole server, kept in the administrator's own Google Drive, so that a lost computer can be replaced. It is off until they do.</p>
+<ul><li>It contains the information of everyone who uses that server: accounts, settings, lists, ratings, watch history and film journals, and the ID and email address of linked Google accounts. If the administrator includes them, it also contains passwords (in a scrambled form), PINs, keys, the permissions Google gave to Helix, and artwork.</li>
+<li>It is encrypted on the computer that runs Helix before it is sent. Only the recovery passphrase the administrator chose can open it. Helix does not store that passphrase, and Google cannot read the contents.</li>
+<li>File names, sizes, dates, the name of the computer and a short recovery guide are not encrypted.</li>
+<li>Helix keeps the number of backups the administrator chose, from 1 to 14, and deletes older ones. Something deleted in Helix stays in these backups until they are replaced.</li></ul>
 <h2>Where the information is kept</h2>
-<p>On the computer that runs Helix, and in your own Google Drive. The permission from Google is stored encrypted on that computer. Helix does not sell what it receives from Google, share it with anyone or use it for advertising.</p>
+<p>On the computer that runs Helix, in your own Google Drive, and, if the whole-server backup is on, encrypted in the administrator's Google Drive. The permission from Google is stored encrypted on that computer. Apart from that encrypted backup, Helix does not share what it receives from Google with anyone. It does not sell it or use it for advertising.</p>
 <h2>How to stop and delete it</h2>
-<ul><li>Unlink Google in Helix under Settings, Google. Helix then deletes its stored permission.</li>
+<ul><li>Unlink Google in Helix under Settings, Google. Helix then deletes its stored permission. A copy can remain in encrypted whole-server backups until they are replaced; withdrawing access at Google, below, makes it useless at once.</li>
 <li>To delete the backups, delete the “Helix backups” folder in your Google Drive.</li>
+<li>An administrator can turn off the whole-server backup in Helix. The files already in Google Drive stay until they are deleted there.</li>
 <li>To withdraw Helix's access at Google, remove it at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li></ul>
 <h2>Google's rules</h2>
 <p>Helix's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
